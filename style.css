@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    transition: 0.5s;
+}
+
+/* Light Mode */
+body.light {
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    color: #000;
+}
+
+/* Dark Mode */
+body.dark {
+    background: linear-gradient(135deg, #141E30, #243B55);
+    color: #fff;
+}
+
+.container {
+    text-align: center;
+    margin-top: 120px;
+}
+
+#clock {
+    font-size: 70px;
+    font-weight: bold;
+}
+
+#date {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
